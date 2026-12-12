@@ -602,7 +602,7 @@
 			repositoryURL = "https://github.com/sparkle-project/Sparkle";
 			requirement = {
 				kind = exactVersion;
-				version = 2.9.1;
+				version = 2.10.1;
 			};
 		};
 		F1B455BC6CC8898275D4EFBE /* XCRemoteSwiftPackageReference "CGMath" */ = {

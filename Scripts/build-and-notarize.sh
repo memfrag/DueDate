@@ -22,7 +22,7 @@ set -euo pipefail
 SCHEME="DueDate (Release)"
 APP_NAME="DueDate"
 KEYCHAIN_PROFILE="notary"
-SPARKLE_VERSION="2.9.1"
+SPARKLE_VERSION="2.10.1"
 GITHUB_REPO="memfrag/DueDate"
 
 # --- Paths ---
